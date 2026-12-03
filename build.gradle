@@ -27,7 +27,7 @@ neoForge {
         }
 
         client {
-            gameDirectory = project.file('C:\\Users\\Wexit\\minecraft\\Instances\\1.21.1 (mod test)\\minecraft')
+            gameDirectory = project.file('run')
             client()
         }
 
@@ -36,7 +36,7 @@ neoForge {
         }
 
         data {
-            gameDirectory = project.file('C:\\Users\\Wexit\\minecraft\\Instances\\1.21.1 (mod test)\\minecraft')
+            gameDirectory = project.file('run')
             data()
             programArguments.addAll '--mod', 'dtstilllife',
                     '--all',
@@ -62,7 +62,7 @@ repositories {
     }
 }
 jar {
-    destinationDirectory = file("C:\\Users\\Wexit\\minecraft\\Instances\\1.21.1 (mod test)\\minecraft\\mods")
+    destinationDirectory = layout.buildDirectory.dir("libs")
 }
 
 dependencies {
@@ -88,7 +88,7 @@ tasks.withType(ProcessResources).configureEach {
             dynamic_trees_version       : dynamic_trees_version,
             still_life_version          : still_life_version,
             dynamic_trees_plus_version  : dynamic_trees_plus_version,
-            vanilla_backport_version_id    : vanilla_backport_version_id,
+            vanilla_backport_version_id : vanilla_backport_version_id,
     ]
     inputs.properties replaceProperties
     filesMatching(["META-INF/neoforge.mods.toml"]) {
