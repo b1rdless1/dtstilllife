@@ -1,8 +1,8 @@
 {
   "common_leaves": "dtstilllife:poplar",
   "common_species": "dtstilllife:poplar",
-  "primitive_log": "spruce_log",
-  "primitive_stripped_log": "stripped_spruce_log",
+  "primitive_log": "minecraft:spruce_log",
+  "primitive_stripped_log": "minecraft:stripped_spruce_log",
   "max_branch_radius": 24,
   "max_signal_depth": 64,
   "generate_surface_root": true

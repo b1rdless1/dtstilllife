@@ -1,7 +1,7 @@
 {
   "common_leaves": "dtstilllife:juniper",
   "common_species": "dtstilllife:juniper",
-  "primitive_log": "spruce_log",
-  "primitive_stripped_log": "stripped_spruce_log",
+  "primitive_log": "minecraft:spruce_log",
+  "primitive_stripped_log": "minecraft:stripped_spruce_log",
   "max_branch_radius": 8
 }
